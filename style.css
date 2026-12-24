@@ -784,11 +784,85 @@ details p {
   max-width: 58ch;
 }
 footer {
+  display: block;
   background: var(--ink);
   color: white;
   border-radius: var(--radius);
-  padding: 5vw 3.2vw;
+  padding: clamp(38px, 4.5vw, 90px) 3.2vw 0;
+  font-size: clamp(14px, 1.05vw, 18px);
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.35fr .7fr 1fr 1.45fr;
+  gap: 3vw;
+  align-items: start;
+  padding-bottom: clamp(38px, 4vw, 82px);
+}
+.footer-brand .logo {
+  font-size: clamp(40px, 3.7vw, 70px);
+}
+.footer-brand p {
+  margin: .85em 0 1.65em;
+  font-size: 1em;
+  color: #c5c7ca;
+}
+.footer-links {
+  display: grid;
+  justify-items: start;
+}
+.footer-links h3 {
+  font-size: .86em;
+  letter-spacing: -.01em;
+  margin: .6em 0 1em;
+  color: #a2a6ac;
+}
+.footer-links :is(a, button) {
+  min-height: 2.55em;
+  text-align: left;
+}
+.footer-links :is(a, button):hover, .footer-base a:hover {
+  color: var(--lime);
+}
+.footer-house {
+  align-self: center;
+  width: 100%;
+  height: auto;
+  color: #ffffff6b;
+}
+.footer-base {
+  border-top: 1px solid #ffffff2b;
+  display: flex;
   justify-content: space-between;
+  align-items: center;
+  padding: 1.8em 0;
+  color: #b9bdc1;
+  font-size: .92em;
+}
+.footer-location {
+  display: flex;
+  align-items: center;
+  gap: .65em;
+}
+.footer-location::before {
+  content: '';
+  width: .6em;
+  height: .6em;
+  background: var(--lime);
+  border-radius: 50%;
+}
+.footer-base a {
+  color: white;
+}
+.footer-base i {
+  transform: rotate(-90deg);
+}
+@media (max-width: 940px) {
+  .footer-main {
+    grid-template-columns: 1.4fr .8fr 1fr;
+  }
+  .footer-house {
+    display: none;
+  }
 }
 dialog {
   color: inherit;
@@ -1102,16 +1176,28 @@ dialog::backdrop {
     gap: 0;
   }
   footer {
-    font-size: 12px;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding: 32px 18px;
+    padding: 32px clamp(17px, 5vw, 32px) 0;
   }
-  footer .logo {
-    font-size: 24px;
+  .footer-main {
+    grid-template-columns: .8fr 1.2fr;
+    gap: 26px 10px;
+    padding-bottom: 24px;
   }
-  footer .pill {
-    padding: 0.9em 1em;
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+  .footer-links :is(a, button) {
+    min-height: 44px;
+  }
+  .footer-base {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding-block: 20px;
+  }
+  .footer-location {
+    grid-column: 1 / -1;
+    grid-row: 1;
   }
 }
 @media (max-width: 380px) {
