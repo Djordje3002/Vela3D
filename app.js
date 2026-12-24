@@ -283,13 +283,13 @@ function download() {
     .map((q, i) => [q.name, answers[i]])
     .concat(Object.entries(details).filter(([, v]) => v));
   const html =
-    '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vela — Your design brief</title><style>body{max-width:670px;margin:4% auto;padding:0 6%;font:16px/1.5 sans-serif;color:#15171b}img{display:block;width:100%;max-height:37vh;object-fit:contain;background:#f5f5f1;border-radius:20px}p{display:grid;grid-template-columns:35% 1fr;border-bottom:1px solid #ddd;padding-bottom:9px;overflow-wrap:anywhere;white-space:pre-wrap}b{text-transform:capitalize}</style><h1>Vela / Design brief</h1>' +
+    '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Marea Homes — Your design brief</title><style>body{max-width:670px;margin:4% auto;padding:0 6%;font:16px/1.5 sans-serif;color:#15171b}img{display:block;width:100%;max-height:37vh;object-fit:contain;background:#f5f5f1;border-radius:20px}p{display:grid;grid-template-columns:35% 1fr;border-bottom:1px solid #ddd;padding-bottom:9px;overflow-wrap:anywhere;white-space:pre-wrap}b{text-transform:capitalize}</style><h1>Marea Homes / Design brief</h1>' +
     (img ? '<img alt="Home concept" src="' + img + '">' : '') +
     rows.map(([key, v]) => '<p><b>' + key + '</b>' + escapeText(v) + '</p>').join('') +
     '<small>Concept only. Your budget is in AUD and excludes land. No consultation has been booked.</small></html>';
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
-  a.download = 'Vela-design-brief.html';
+  a.download = 'Marea-Homes-design-brief.html';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }

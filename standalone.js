@@ -7,8 +7,8 @@ const files = [
   'city-beach.jpg',
   'scarborough.jpg',
   'manrope.woff2',
-  'icon.svg',
-  'vela.svg',
+  'marea-icon.svg',
+  'marea.svg',
   'pool-house.jpg',
   'garden-house.jpg',
   'alfresco-house.jpg',
@@ -36,4 +36,4 @@ html =
   '\n-->';
 if (!html.includes('<style>') || html.includes('src="app.js"') || !html.includes('data:font/woff2'))
   throw Error('Missing embedded assets');
-writeFileSync(process.argv[2] || 'Vela3D.html', html);
+writeFileSync(process.argv[2] || 'MareaHomes.html', html);

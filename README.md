@@ -1,4 +1,4 @@
-# Vela3D
+# Marea Homes
 
 **A coastal home portfolio with a real-time 3D design planner.** Explore three homes set along Perth’s coast, try 81 design combinations and take a personalised brief to a conversation with a builder.
 
@@ -67,7 +67,7 @@ For a one-file copy with all assets embedded, run the following command from the
 node standalone.js
 ```
 
-Open the resulting `Vela3D.html` or share it as a single file. For a static web host, serve `index.html` with the local scripts, stylesheet, fonts, images, SVG files and third-party notices in the same directory.
+Open the resulting `MareaHomes.html` or share it as a single file. For a static web host, serve `index.html` with the local scripts, stylesheet, fonts, images, SVG files and third-party notices in the same directory.
 
 ### File guide
 
@@ -80,13 +80,13 @@ Open the resulting `Vela3D.html` or share it as a single file. For a static web 
 | [model.js](model.js) | Prebuilt browser bundle including Three.js |
 | [test.js](test.js) | Geometry and static checks |
 | [standalone.js](standalone.js) | Offline HTML packager |
-| [vela.svg](vela.svg) and [icon.svg](icon.svg) | Scalable brand mark and browser icon |
+| [marea.svg](marea.svg) and [marea-icon.svg](marea-icon.svg) | Scalable brand mark and browser icon |
 
 ## Browser support and privacy
 
 Use a browser with WebGL 2 and hardware acceleration for the interactive model. Without WebGL 2 the planner displays a sample image for the chosen home type and can still export the selections. Refreshing the page clears the current session. Save the brief before leaving.
 
-Vela is a concept project. The architectural images are AI-generated, the sample homeowner reviews are illustrative, and the project names are fictional. The consultation flow runs locally. It does not send contact information, book appointments or connect to a CRM. A downloaded brief includes any personal details you enter, so review it before sharing.
+Marea Homes is a concept project. The architectural images are AI-generated, the sample homeowner reviews are illustrative, and the project names are fictional. The consultation flow runs locally. It does not send contact information, book appointments or connect to a CRM. A downloaded brief includes any personal details you enter, so review it before sharing.
 
 ## Credits
 
