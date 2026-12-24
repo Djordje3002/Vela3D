@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f5f2" />
+    <title>Vela — Custom homes on Perth’s coast</title>
+    <meta
+      name="description"
+      content="Explore Vela’s coastal homes and create your own interactive 3D home concept for Perth’s coast."
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <script defer src="model.js"></script>
+  </head>
+  <body>
+    <main>
+      <section id="home" class="hero" aria-label="Vela Homes">
+        <img
+          class="cover"
+          fetchpriority="high"
+          src="cottesloe.jpg"
+          alt="A glass and timber pavilion over an infinity pool on the coast at dusk"
+        />
+        <div class="intro" aria-hidden="true">
+          <div><i></i><i></i><i></i></div>
+        </div>
+        <header>
+          <a class="logo" href="#home" aria-label="Vela home"><img src="vela.svg" alt="" />Vela</a>
+          <nav id="navigation">
+            <a href="#home">Home</a><a href="#planner">3D planner</a><a href="#projects">Projects</a
+            ><a href="#team">Team</a><a href="#process">Process</a><a href="#faqs">FAQs</a>
+          </nav>
+          <div class="actions">
+            <button
+              class="round glass"
+              data-icon="phone"
+              aria-label="Contact Vela"
+              data-contact
+            ></button
+            ><a href="#planner" class="pill">Plan in 3D <i data-icon="up"></i></a
+            ><button
+              class="round glass"
+              id="menu"
+              aria-controls="navigation"
+              aria-expanded="false"
+              aria-label="Toggle menu"
+              data-icon="menu"
+            ></button>
+          </div>
+        </header>
+        <div class="copy">
+          <h1>
+            <span><b>Custom homes</b></span
+            ><span><em>on Perth’s coast.</em></span>
+          </h1>
+          <button class="rating" data-reviews>
+            <span class="stars"></span
+            ><span class="quote">“We can see the ocean from the kitchen.”</span
+            ><span>3 reviews <i data-icon="up"></i></span>
+          </button>
+        </div>
+        <div class="hero-foot">
+          <button data-project="0"><i data-icon="pin"></i>Cottesloe, WA</button
+          ><a href="#planner"><i data-icon="mouse"></i>Scroll to plan</a>
+        </div>
+        <form class="quick" id="quick">
+          <label
+            ><span><i data-icon="pin"></i>Build location</span
+            ><select id="suburb" aria-label="Build location"></select
+          ></label>
+          <label
+            ><span><i data-icon="home"></i>Home type</span
+            ><select id="type" aria-label="Home type"></select
+          ></label>
+          <label
+            ><span><i data-icon="wallet"></i>Build budget</span
+            ><select id="budget" aria-label="Build budget"></select
+          ></label>
+          <button class="round go" aria-label="Start my 3D plan" data-icon="up"></button>
+        </form>
+      </section>
+      <section id="planner" class="planner">
+        <div class="viewer">
+          <div
+            id="stage"
+            role="group"
+            tabindex="0"
+            aria-label="3D house. Drag or use the left and right arrow keys to rotate."
+          ></div>
+          <div class="view-title">
+            <span><i data-icon="box"></i>Your 3D concept</span
+            ><button id="reset" class="round" data-icon="reset" aria-label="Reset view"></button>
+          </div>
+          <div class="rotate">
+            <button class="round" id="left" aria-label="Rotate left" data-icon="left"></button>Drag
+            to rotate<button
+              class="round"
+              id="right"
+              aria-label="Rotate right"
+              data-icon="right"
+            ></button>
+          </div>
+        </div>
+        <div class="wizard">
+          <div class="step-head">
+            <button id="back"><i data-icon="left"></i> Back</button><span id="counter"></span
+            ><button id="restart">Start over</button>
+          </div>
+          <div id="question" aria-live="polite"></div>
+          <div class="step-foot">
+            <button data-reviews>
+              <span class="stars"></span>Homeowner reviews <i data-icon="up"></i></button
+            ><button data-contact><i data-icon="phone"></i>Contact</button>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="block">
+        <div class="tag">Our projects</div>
+        <h2>Selected homes.</h2>
+        <div id="gallery"></div>
+      </section>
+      <section id="team" class="block split">
+        <img
+          src="city-beach.jpg"
+          alt="Sunlit courtyard and living spaces in City Beach"
+          loading="lazy"
+        />
+        <div>
+          <div class="tag">Our team</div>
+          <h2>One team, from sketch to site.</h2>
+          <p>
+            Our designers, interior specialists and builders work together from the first walk
+            around your block. We start with the way you live, where the afternoon sun lands and
+            which views you want to wake up to.
+          </p>
+          <button data-contact class="pill">Talk to the team <i data-icon="up"></i></button>
+        </div>
+      </section>
+      <section id="process" class="block">
+        <div class="tag">Our process</div>
+        <h2>How we build.</h2>
+        <div class="steps">
+          <article>
+            <small>01</small>
+            <h3>The brief</h3>
+            <p>
+              Choose a layout, finish and outdoor space in the planner. Bring the concept and your
+              priorities to a design conversation.
+            </p>
+          </article>
+          <article>
+            <small>02</small>
+            <h3>The design</h3>
+            <p>
+              We map the light, breeze and outlook on your block, then refine the floor plan,
+              materials and budget together.
+            </p>
+          </article>
+          <article>
+            <small>03</small>
+            <h3>The build</h3>
+            <p>
+              After approvals, your site supervisor coordinates the trades and walks you through
+              each milestone up to handover.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="faqs" class="block info">
+        <div>
+          <div class="tag">FAQs</div>
+          <h2>Good to know.</h2>
+        </div>
+        <div>
+          <details>
+            <summary>Where do you build?</summary>
+            <p>
+              Our focus is Perth’s coastal suburbs, from North Fremantle to Scarborough. Enter
+              another suburb in the planner to include it in your brief.
+            </p>
+          </details>
+          <details>
+            <summary>Can I start without a block?</summary>
+            <p>
+              Yes. Select a suburb you’re considering and use the notes field to tell us you’re
+              still looking.
+            </p>
+          </details>
+          <details>
+            <summary>Is my 3D concept a final design?</summary>
+            <p>
+              It’s a starting point. A detailed layout depends on the dimensions, slope and
+              orientation of your site and the planning requirements for your area.
+            </p>
+          </details>
+          <details>
+            <summary>Does the budget include land?</summary>
+            <p>
+              Choose a range for the house and site works alone. The planner records your budget as
+              part of your design brief and does not calculate a quote.
+            </p>
+          </details>
+          <details>
+            <summary>Can I keep my design?</summary>
+            <p>
+              Yes. At the end of the planner, download your brief with a snapshot of your home and
+              all your selections.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="logo" href="#home"><img src="vela.svg" alt="" />Vela</a
+      ><a class="pill" href="#planner">Plan in 3D <i data-icon="up"></i></a
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+    <dialog>
+      <button class="round close" aria-label="Close" data-icon="close"></button>
+      <div id="modal"></div>
+    </dialog>
+  </body>
+</html>
