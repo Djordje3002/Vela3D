@@ -1,12 +1,16 @@
-# Marea Homes
+# Marea Homes · 3D home planner
 
-**A coastal home portfolio with a real-time 3D design planner.** Explore three homes set along Perth’s coast, try 81 design combinations and take a personalised brief to a conversation with a builder.
+[**Explore Marea Homes](https://djordje3002.github.io/Vela3D/) · [Open the planner](https://djordje3002.github.io/Vela3D/#planner) · [Model source](model.source.js) · [Run locally](#development)
 
-![Ocean House, an open coastal pavilion looking out over the water at dusk](cottesloe.jpg)
+Design a coastal home, orbit the model and download a brief with a snapshot of the angle you chose. Three.js builds **81 distinct designs** from four choices. The planner keeps location and budget in the brief so those inputs never change the geometry.
+
+[![Ocean House opening onto the coast at dusk](cottesloe.jpg)](https://djordje3002.github.io/Vela3D/)
+
+**Inspect one change.** Start with a single-storey home and a pool. Change only the backyard to **Alfresco**. The outdoor area updates independently of the house. [The geometry checks](test.js) cover all 81 variants, including lot boundaries and finite instance data.
 
 ## Try the planner
 
-Download the [project ZIP](https://github.com/Djordje3002/Vela3D/archive/refs/heads/main.zip), extract it and open **index.html** in a current browser. Keep the files together. The viewer, typeface and images are included, so the site can run offline.
+For offline use, download the [project ZIP](https://github.com/Djordje3002/Vela3D/archive/refs/heads/main.zip), extract it and open **index.html** in a current browser. Keep the files together. The viewer, typeface and images are included, so the site can run offline.
 
 1. Pick a suburb, home type or budget in the opening bar. You can also go straight to **Plan in 3D**.
 2. Choose the features that matter to you. The planner skips choices you made on the home page.
@@ -49,7 +53,7 @@ The site uses semantic HTML, CSS and vanilla JavaScript. Three.js constructs the
 
 ## Development
 
-No installation is required to view the committed site. To work on the model, use Node.js 22.17 or a compatible newer release and npm.
+Open `index.html` with its neighbouring assets to preview the site without installing packages. To work on the model, use Node.js 22.17 or a compatible newer release and npm.
 
 ```sh
 git clone https://github.com/Djordje3002/Vela3D.git
