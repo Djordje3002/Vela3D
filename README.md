@@ -1,12 +1,18 @@
-# Marea Homes · 3D home planner
+<h1 align="center">Marea Homes</h1>
 
-[**Explore Marea Homes](https://djordje3002.github.io/Vela3D/) · [Open the planner](https://djordje3002.github.io/Vela3D/#planner) · [Model source](model.source.js) · [Run locally](#development)
+<p align="center">Design a coastal home, orbit the model and save your chosen view in a downloadable brief.</p>
 
-Design a coastal home, orbit the model and download a brief with a snapshot of the angle you chose. Three.js builds **81 distinct designs** from four choices. The planner keeps location and budget in the brief so those inputs never change the geometry.
+<p align="center"><a href="https://djordje3002.github.io/Vela3D/"><strong>Explore Marea Homes ↗</strong></a> &nbsp; · &nbsp; Three.js · Procedural geometry · 81 designs</p>
 
 [![Ocean House opening onto the coast at dusk](cottesloe.jpg)](https://djordje3002.github.io/Vela3D/)
 
-**Inspect one change.** Start with a single-storey home and a pool. Change only the backyard to **Alfresco**. The outdoor area updates independently of the house. [The geometry checks](test.js) cover all 81 variants, including lot boundaries and finite instance data.
+[Open the planner](https://djordje3002.github.io/Vela3D/#planner) · [Model source](model.source.js) · [Run locally](#development)
+
+## What changes when you switch the backyard?
+
+Start with a single-storey home and a pool. Switch to **Alfresco**. The outdoor area updates independently of the house. Four design choices control the geometry, while location and budget stay in the brief.
+
+[The geometry checks](test.js) cover all 81 variants, including lot boundaries and finite instance data.
 
 ## Try the planner
 
@@ -98,3 +104,5 @@ Inspired by the Vela home-builder concept shown by [Arcline Solutions](https://w
 
 - [Three.js](https://threejs.org/) powers the 3D viewer. See the [MIT licence](Three-LICENSE.txt).
 - [Manrope](https://github.com/sharanda/manrope) is bundled locally. See the [SIL Open Font License](Manrope-LICENSE.txt).
+
+[Explore Marea Homes ↗](https://djordje3002.github.io/Vela3D/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
